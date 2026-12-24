@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Smart Study Planner",
+  "description": "A smart study planner for college students to manage subjects, exam countdowns, difficulty and priority weighting, automated daily study timetables, task checklists, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
